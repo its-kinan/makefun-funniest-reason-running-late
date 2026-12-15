@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/its-kinan/makefun-funniest-reason-running-late/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c/its-kinan/makefun-funniest-reason-running-late/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c)
 
-A deterministic one-line entry for make.fun's funniest-reason-you're-running-late bounty: `main.ts` writes a single tight, vivid excuse to `entry.txt`.
+A deterministic one-line entry for the funniest reason for running late today.
 
 ## Run it
 
